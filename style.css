@@ -162,6 +162,11 @@
 
 .Explain01{
     color: #000000;
+    position:  relative;
+}
+
+.explain01{
+    transform: translate(50px, 4000px);
 }
 
 
